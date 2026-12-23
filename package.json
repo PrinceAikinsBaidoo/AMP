@@ -12,7 +12,8 @@
     "generate-wallets": "tsx scripts/generate-wallets.ts",
     "dev": "nodemon --exec tsx src/index.ts",
     "test-wallet": "tsx scripts/test-wallet.ts",
-    "mint-usdt": "tsx scripts/mint-usdt.ts"
+    "mint-usdt": "tsx scripts/mint-usdt.ts",
+    "test:validation": "tsx scripts/test-validation.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.39.0",
